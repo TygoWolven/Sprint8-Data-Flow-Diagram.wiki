@@ -18,7 +18,7 @@ Welkom in de wiki voor leertaak: _"server-side-rendering-data-flow-diagram"._
      - [Bouwen](https://github.com/TygoWolven/server-side-rendering-data-flow-diagram/wiki/Week-2#bouwen)
      - [Testen](https://github.com/TygoWolven/server-side-rendering-data-flow-diagram/wiki/Week-2#testen)
      - [Integreren](https://github.com/TygoWolven/server-side-rendering-data-flow-diagram/wiki/Week-2#integreren)
-     - [Code Review](https://github.com/TygoWolven/server-side-rendering-data-flow-diagram/wiki/Week-2#code-review)
+     - [Sprint Review](https://github.com/TygoWolven/server-side-rendering-data-flow-diagram/wiki/Week-2#sprint-review)
 
 
 ## Definitions of Done
