@@ -7,4 +7,6 @@ In deze deeltaak ga ik een UML-Diagram maken voor de leertaak: _"server-side-ren
 ## Inhoudsopgave
 - [UML-Diagram](https://github.com/TygoWolven/Sprint8-Data-Flow-Diagram/wiki/UML%E2%80%90Diagram)
 
+<br>
+
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
